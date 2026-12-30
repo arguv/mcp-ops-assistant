@@ -9,4 +9,13 @@ Planned capabilities:
 - Application logs
 - Diagnostic history in PostgreSQL
 
-Current stage: initial Python package setup.
+## Check CPU usage
+
+From the project directory:
+
+```bash
+uv run python scripts/check_cpu.py
+```
+
+The client starts the MCP server, requests a one-second CPU measurement,
+prints the result, and stops the server.
