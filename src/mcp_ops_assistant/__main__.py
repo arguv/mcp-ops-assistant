@@ -1,6 +1,8 @@
 import logging
 import sys
 
+from mcp_ops_assistant.server import mcp
+
 
 logger = logging.getLogger(__name__)
 
@@ -12,7 +14,8 @@ def main() -> None:
         stream=sys.stderr,
     )
 
-    logger.info("AI Operations Assistant setup complete")
+    logger.info("Starting AI Operations Assistant over stdio")
+    mcp.run(transport="stdio")
 
 
 if __name__ == "__main__":
